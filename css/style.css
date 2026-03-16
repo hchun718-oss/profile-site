@@ -1,0 +1,39 @@
+@charset "UTF-8";
+body{
+    font-family: 'Noto Sans JP', sans-serif;
+}
+
+.wrapper{
+    width: 1080px;
+    margin: 0 auto;
+    padding-top: 60px;
+}
+.continer{
+    width: 760px;
+    margin: 0 auto;
+    padding-top: 64px;
+}
+
+.name{
+    font-size: 32px;
+    font-weight: bold;
+    color: #000;
+    border-bottom: #000 1px solid;
+}
+.section-ttl{
+    background-color: #B5D569;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 8px 0 8px 8px;
+    margin-top: 40px;
+}
+.section-wrap p{
+    padding-top: 24px;
+}
+.work-img{
+    margin-top: 8px;
+}
+.footer{
+    text-align: center;
+    padding: 80px 0 16px 0;
+}
